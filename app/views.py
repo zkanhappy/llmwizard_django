@@ -3273,10 +3273,11 @@ def get_user_agents(request):
 
 
 from azure.storage.blob import BlobServiceClient
+from django.conf import settings
 
 # Azure bağlantı ayarları
-AZURE_STORAGE_CONNECTION_STRING = "DefaultEndpointsProtocol=https;AccountName=bucketevolve;AccountKey=/SHVOH5IF3gpi9EllHyPaolHIZ43ymVjF0Kz3Sgsa9CFbRDrlyRSrF7peLdYv/G88h0dxLQQJhI/+AStv0i6Yg==;EndpointSuffix=core.windows.net"
-AZURE_CONTAINER_NAME = "dalle-images"
+AZURE_STORAGE_CONNECTION_STRING = settings.AZURE_STORAGE_CONNECTION_STRING
+AZURE_CONTAINER_NAME = settings.AZURE_CONTAINER_NAME
 
 def upload_to_azure_blob(image_data: bytes, blob_name: str) -> str:
     """

@@ -147,3 +147,7 @@ STATIC_URL = 'static/'
 # https://docs.djangoproject.com/en/5.1/ref/settings/#default-auto-field
 
 DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'
+
+# Azure Storage Settings
+AZURE_STORAGE_CONNECTION_STRING = "DefaultEndpointsProtocol=https;AccountName=bucketevolve;AccountKey=/SHVOH5IF3gpi9EllHyPaolHIZ43ymVjF0Kz3Sgsa9CFbRDrlyRSrF7peLdYv/G88h0dxLQQJhI/+AStv0i6Yg==;EndpointSuffix=core.windows.net"
+AZURE_CONTAINER_NAME = "dalle-images"

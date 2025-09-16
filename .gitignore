@@ -143,3 +143,7 @@ psql_yedek/
 
 # Celery beat schedule
 celerybeat-schedule.db
+
+# Large database files
+*.bson
+*.metadata.json
